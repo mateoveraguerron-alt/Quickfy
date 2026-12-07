@@ -54,3 +54,7 @@ En producción, con usuarios reales y en mejora continua. En desarrollo: versió
 
 **Mateo Vera** · Desarrollador de software · Guayaquil, Ecuador
 [Contacto: correo o LinkedIn]
+CAPTURAS DE QUICKFY
+<img width="1919" height="1029" alt="Captura de pantalla 2026-12-06 210158" src="https://github.com/user-attachments/assets/e5cac7e2-dda4-47fb-a62a-1ebca3084045" />
+<img width="1919" height="1029" alt="Captura de pantalla 2026-12-06 210236" src="https://github.com/user-attachments/assets/d9edb386-97a8-4b5f-87e6-ccb6e3f3829a" />
+
